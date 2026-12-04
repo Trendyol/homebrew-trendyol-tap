@@ -12,7 +12,7 @@
 class StoveNext < Formula
   desc "Local observability dashboard for Stove e2e test runs (dev channel)"
   homepage "https://github.com/Trendyol/stove"
-  version "1.0.0.592-SNAPSHOT"
+  version "1.0.0.593-SNAPSHOT"
   license "Apache-2.0"
 
   livecheck do
@@ -24,13 +24,13 @@ class StoveNext < Formula
   on_macos do
     depends_on arch: :arm64
     url "https://github.com/Trendyol/homebrew-trendyol-tap/releases/download/next/stove-#{version}-darwin-arm64.tar.gz"
-    sha256 "427909d4f43243679f61b5097c1d4e04f430e62468b900bec1c24ee860af50c4"
+    sha256 "f9485404f1ae3ccfc714629321a4bd9ea94c42f21246b71652725796f8eaa375"
   end
 
   on_linux do
     if Hardware::CPU.intel?
       url "https://github.com/Trendyol/homebrew-trendyol-tap/releases/download/next/stove-#{version}-linux-amd64.tar.gz"
-      sha256 "e66ac1edae73e417fa0e365359c3e1924e69c81965bcdcfac4a75a26dd92a156"
+      sha256 "ac03ea099cb63de14cea01f2be4511cba5ef810b73bb5dadf5d7ed61cbeb03ad"
     end
   end
 
