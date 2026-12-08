@@ -6,7 +6,7 @@
 class Stove < Formula
   desc "Local observability dashboard for Stove e2e test runs"
   homepage "https://github.com/Trendyol/stove"
-  version "0.29.2"
+  version "0.29.3"
   license "Apache-2.0"
 
   conflicts_with "stove-next", because: "both install a `stove` binary"
@@ -14,13 +14,13 @@ class Stove < Formula
   on_macos do
     depends_on arch: :arm64
     url "https://github.com/Trendyol/stove/releases/download/v#{version}/stove-#{version}-darwin-arm64.tar.gz"
-    sha256 "6c4a29a1d70a8859d616afb898a3deaf0aabce1f986f068d3174dabec1762139"
+    sha256 "5c82f9660dfaa3ca98030a1447e1575f49a18999855e1ec8fba422df464d8197"
   end
 
   on_linux do
     if Hardware::CPU.intel?
       url "https://github.com/Trendyol/stove/releases/download/v#{version}/stove-#{version}-linux-amd64.tar.gz"
-      sha256 "f1d8405ed9fae1e99721ae5d4c7fe9d0faaf2d53845ae7dd2b70f46c1a7460b7"
+      sha256 "d8f528d91b70ca290b9c27fbf3e2a3937756344a0e67cc55f21a629e6068a6cc"
     end
   end
 
